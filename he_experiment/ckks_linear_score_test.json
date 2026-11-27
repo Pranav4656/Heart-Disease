@@ -1,0 +1,9 @@
+{
+  "feature_count": 30,
+  "plaintext_linear_score": -23.545284365829264,
+  "decrypted_encrypted_score": -23.545289992447344,
+  "absolute_error": 5.626618079901391e-06,
+  "tolerance": 0.001,
+  "numerical_test_passed": true,
+  "note": "Numerical CKKS proof-of-concept; not a security certification."
+}

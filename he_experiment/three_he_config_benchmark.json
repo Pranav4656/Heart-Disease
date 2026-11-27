@@ -1,0 +1,59 @@
+[
+  {
+    "configuration": "Config_1",
+    "poly_modulus_degree": 8192,
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      60
+    ],
+    "total_coeff_modulus_bits": 200,
+    "setup_seconds": 0.2355,
+    "encrypted_score_seconds": 0.0173,
+    "absolute_error": 3.3585265164504108e-06,
+    "numerical_test_passed": true,
+    "serialized_result_bytes": 235059,
+    "security_note": "Candidate configuration; not independently security-certified."
+  },
+  {
+    "configuration": "Config_2",
+    "poly_modulus_degree": 16384,
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      40,
+      40,
+      60
+    ],
+    "total_coeff_modulus_bits": 280,
+    "setup_seconds": 1.1259,
+    "encrypted_score_seconds": 0.0845,
+    "absolute_error": 3.974468892309346e-05,
+    "numerical_test_passed": true,
+    "serialized_result_bytes": 855685,
+    "security_note": "Candidate configuration; not independently security-certified."
+  },
+  {
+    "configuration": "Config_3",
+    "poly_modulus_degree": 32768,
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      60
+    ],
+    "total_coeff_modulus_bits": 360,
+    "setup_seconds": 4.8456,
+    "encrypted_score_seconds": 1.1695,
+    "absolute_error": 2.2764615938086763e-05,
+    "numerical_test_passed": true,
+    "serialized_result_bytes": 2503405,
+    "security_note": "Candidate configuration; not independently security-certified."
+  }
+]

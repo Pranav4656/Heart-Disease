@@ -1,0 +1,22 @@
+{
+  "configuration": "1",
+  "poly_modulus_degree": 8192,
+  "coeff_mod_bit_sizes": [
+    60,
+    40,
+    40,
+    60
+  ],
+  "samples_tested": 10,
+  "feature_count": 30,
+  "server_has_secret_key": false,
+  "client_has_secret_key": true,
+  "plaintext_accuracy": 1.0,
+  "encrypted_prediction_accuracy": 1.0,
+  "prediction_agreement_with_plaintext": 1.0,
+  "mean_absolute_score_error": 2.7455644698193284e-06,
+  "max_absolute_score_error": 7.717593760503405e-06,
+  "elapsed_seconds": 0.23085329999958049,
+  "seconds_per_sample": 0.02308532999995805,
+  "note": "Synthetic data; not clinical validation. Local client-server simulation, not network deployment or a security audit. Model weights and bias remain plaintext."
+}

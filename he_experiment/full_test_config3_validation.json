@@ -1,0 +1,28 @@
+{
+  "configuration": "Config_3",
+  "poly_modulus_degree": 32768,
+  "coeff_mod_bit_sizes": [
+    60,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    60
+  ],
+  "test_samples": 7500,
+  "feature_count": 30,
+  "plaintext_accuracy": 0.9824,
+  "encrypted_score_accuracy": 0.9824,
+  "plaintext_f1": 0.9790409653858367,
+  "encrypted_score_f1": 0.9790409653858367,
+  "plaintext_roc_auc": 0.9987671078914065,
+  "encrypted_score_roc_auc": 0.9987671078914065,
+  "prediction_agreement": 1.0,
+  "mean_absolute_score_error": 3.3162566701220806e-05,
+  "max_absolute_score_error": 0.00031102830172358154,
+  "total_encrypted_inference_seconds": 3406.4275395000004,
+  "mean_seconds_per_sample": 0.4541903386000001,
+  "note": "Synthetic-data experiment; not clinical validation or a cryptographic security certification."
+}

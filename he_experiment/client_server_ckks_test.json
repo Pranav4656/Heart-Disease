@@ -1,0 +1,16 @@
+{
+  "experiment": "Client-server CKKS encrypted linear score",
+  "feature_count": 30,
+  "server_has_secret_key": false,
+  "server_has_public_key": true,
+  "client_has_secret_key": true,
+  "plaintext_score": -23.545284365829264,
+  "decrypted_encrypted_score": -23.54528389982006,
+  "absolute_error": 4.660092045583042e-07,
+  "tolerance": 0.001,
+  "passed": true,
+  "server_compute_seconds": 0.01833009999973001,
+  "encrypted_input_bytes": 331120,
+  "encrypted_result_bytes": 235079,
+  "note": "Local simulation only; no network transport or independent security audit. Model weights and bias are sent in plaintext."
+}

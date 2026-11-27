@@ -1,0 +1,9 @@
+{
+  "model": "LogisticRegression",
+  "dataset": "mechanistic",
+  "test_samples": 7500,
+  "accuracy": 0.9824,
+  "f1": 0.9790409653858367,
+  "roc_auc": 0.9987671078914065,
+  "note": "Synthetic-data proof-of-concept; not clinical validation."
+}
